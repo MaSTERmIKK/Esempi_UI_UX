@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX/UI Lab - Principi avanzati</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav>
+      <div class="logo">UX/UI Lab 2</div>
+      <div class="nav-links">
+        <a href="#carico">Carico cognitivo</a>
+        <a href="#errori">Errori</a>
+        <a href="#controllo">Controllo</a>
+        <a href="#disclosure">Progressive disclosure</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">Secondo laboratorio interattivo</p>
+      <h1>Altri principi UX/UI da vedere nella pratica</h1>
+      <p>
+        Questa demo mostra come le scelte progettuali influenzano
+        comprensione, sicurezza, libertà d'azione e complessità percepita.
+      </p>
+      <a href="#carico" class="main-button">Inizia il laboratorio</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="carico" class="lesson">
+      <div class="section-header">
+        <div>
+          <span>01</span>
+          <h2>Riduzione del carico cognitivo</h2>
+        </div>
+        <button class="toggle-button" data-target="cognitive-demo" data-class="cognitive-bad">
+          Aumenta il carico cognitivo
+        </button>
+      </div>
+
+      <p class="intro">
+        L'utente non dovrebbe ricordare troppe informazioni o scegliere
+        tra troppe opzioni contemporaneamente.
+      </p>
+
+      <div id="cognitive-demo" class="demo cognitive-demo">
+        <div class="content-card">
+          <h3>Scegli il tipo di corso</h3>
+          <p>Seleziona una categoria per continuare.</p>
+
+          <div class="choice-grid">
+            <button>Programmazione</button>
+            <button>Data Science</button>
+            <button>UX/UI</button>
+            <button>Cybersecurity</button>
+
+            <button class="extra-choice">Cloud</button>
+            <button class="extra-choice">DevOps</button>
+            <button class="extra-choice">Database</button>
+            <button class="extra-choice">AI generativa</button>
+            <button class="extra-choice">Networking</button>
+            <button class="extra-choice">Testing</button>
+            <button class="extra-choice">Game Development</button>
+            <button class="extra-choice">Mobile</button>
+          </div>
+        </div>
+
+        <aside>
+          <h3>Cosa osservare</h3>
+          <p>
+            Con poche opzioni la scelta è più veloce. Troppe alternative
+            aumentano esitazione e tempo decisionale.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="errori" class="lesson alternate">
+      <div class="section-header">
+        <div>
+          <span>02</span>
+          <h2>Prevenzione degli errori</h2>
+        </div>
+        <button class="toggle-button" data-target="error-demo" data-class="error-bad">
+          Disattiva la prevenzione
+        </button>
+      </div>
+
+      <p class="intro">
+        Un buon design impedisce gli errori prima che accadano,
+        invece di limitarsi a segnalarli dopo.
+      </p>
+
+      <div id="error-demo" class="demo error-demo">
+        <div class="content-card">
+          <h3>Elimina progetto</h3>
+          <p>
+            Questa azione rimuoverà definitivamente il progetto selezionato.
+          </p>
+
+          <label class="confirm-row">
+            <input type="checkbox" id="confirmDelete">
+            Confermo di aver compreso le conseguenze
+          </label>
+
+          <button id="deleteButton" class="danger-button" disabled>
+            Elimina definitivamente
+          </button>
+
+          <p id="deleteMessage" class="delete-message"></p>
+        </div>
+
+        <aside>
+          <h3>Cosa osservare</h3>
+          <p>
+            La conferma esplicita e il pulsante inizialmente disabilitato
+            evitano azioni distruttive accidentali.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="controllo" class="lesson">
+      <div class="section-header">
+        <div>
+          <span>03</span>
+          <h2>Controllo e libertà dell'utente</h2>
+        </div>
+        <button class="toggle-button" data-target="control-demo" data-class="control-bad">
+          Rimuovi annulla
+        </button>
+      </div>
+
+      <p class="intro">
+        Gli utenti devono poter correggere una scelta, tornare indietro
+        o annullare un'azione senza sentirsi bloccati.
+      </p>
+
+      <div id="control-demo" class="demo control-demo">
+        <div class="content-card">
+          <h3>Elementi nel carrello</h3>
+
+          <div class="cart-row" id="cartItem">
+            <div>
+              <strong>Corso UX/UI completo</strong>
+              <p>Accesso annuale</p>
+            </div>
+            <button id="removeItem" class="secondary-button">Rimuovi</button>
+          </div>
+
+          <div id="undoBox" class="undo-box">
+            <span>Elemento rimosso.</span>
+            <button id="undoButton">Annulla</button>
+          </div>
+        </div>
+
+        <aside>
+          <h3>Cosa osservare</h3>
+          <p>
+            La possibilità di annullare riduce ansia e paura di sbagliare,
+            aumentando la fiducia nell'interfaccia.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="disclosure" class="lesson alternate">
+      <div class="section-header">
+        <div>
+          <span>04</span>
+          <h2>Progressive disclosure</h2>
+        </div>
+        <button class="toggle-button" data-target="disclosure-demo" data-class="disclosure-bad">
+          Mostra tutto insieme
+        </button>
+      </div>
+
+      <p class="intro">
+        Le informazioni avanzate dovrebbero apparire solo quando servono,
+        evitando di sovraccaricare l'interfaccia iniziale.
+      </p>
+
+      <div id="disclosure-demo" class="demo disclosure-demo">
+        <div class="content-card">
+          <h3>Impostazioni account</h3>
+
+          <div class="setting-row">
+            <label for="name">Nome visualizzato</label>
+            <input id="name" type="text" value="Mario Rossi">
+          </div>
+
+          <button id="advancedToggle" class="secondary-button">
+            Mostra impostazioni avanzate
+          </button>
+
+          <div id="advancedSettings" class="advanced-settings">
+            <div class="setting-row">
+              <label for="timezone">Fuso orario</label>
+              <select id="timezone">
+                <option>Europa/Roma</option>
+                <option>Europa/Londra</option>
+                <option>America/New York</option>
+              </select>
+            </div>
+
+            <div class="setting-row">
+              <label for="session">Durata sessione</label>
+              <select id="session">
+                <option>30 minuti</option>
+                <option>60 minuti</option>
+                <option>120 minuti</option>
+              </select>
+            </div>
+
+            <div class="setting-row">
+              <label for="notifications">Frequenza notifiche</label>
+              <select id="notifications">
+                <option>Immediata</option>
+                <option>Giornaliera</option>
+                <option>Settimanale</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <h3>Cosa osservare</h3>
+          <p>
+            Mostrare prima le opzioni essenziali rende il compito più semplice.
+            I dettagli avanzati restano disponibili senza invadere la schermata.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <h2>Quattro principi diversi, un unico obiettivo</h2>
+      <div class="final-grid">
+        <article>
+          <h3>Carico cognitivo</h3>
+          <p>Ridurre ciò che l'utente deve ricordare o confrontare.</p>
+        </article>
+        <article>
+          <h3>Prevenzione degli errori</h3>
+          <p>Bloccare o rallentare le azioni rischiose.</p>
+        </article>
+        <article>
+          <h3>Controllo dell'utente</h3>
+          <p>Permettere annullamento e recupero.</p>
+        </article>
+        <article>
+          <h3>Progressive disclosure</h3>
+          <p>Mostrare la complessità solo quando necessaria.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Laboratorio didattico UX/UI - Principi avanzati
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

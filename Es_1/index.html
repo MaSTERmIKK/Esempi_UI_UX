@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX e UI nella pratica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">UX/UI Lab</div>
+      <div class="nav-links">
+        <a href="#ux">UX</a>
+        <a href="#ui">UI</a>
+        <a href="#accessibilita">Accessibilità</a>
+        <a href="#feedback">Feedback</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div>
+        <p class="eyebrow">Laboratorio interattivo</p>
+        <h1>Capire UX e UI osservando cosa cambia</h1>
+        <p>
+          Ogni sezione contiene un pulsante che attiva o disattiva
+          una scelta progettuale importante. Prova le modifiche e osserva
+          come cambia l'esperienza dell'utente.
+        </p>
+        <a class="primary-button" href="#ux">Inizia l'esperimento</a>
+      </div>
+
+      <div class="hero-card">
+        <span class="badge">UX</span>
+        <h2>Esperienza</h2>
+        <p>Quanto è semplice, chiaro e piacevole usare un prodotto.</p>
+
+        <span class="badge badge-ui">UI</span>
+        <h2>Interfaccia</h2>
+        <p>Come appaiono e comunicano gli elementi visivi.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="ux" class="lesson-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-number">01</span>
+          <h2>User Experience: chiarezza e gerarchia</h2>
+        </div>
+        <button class="toggle-button" data-toggle="ux-bad">
+          Disattiva buona UX
+        </button>
+      </div>
+
+      <p class="section-description">
+        Una buona UX guida l'utente con contenuti ordinati, priorità visive,
+        testi brevi e azioni riconoscibili.
+      </p>
+
+      <div class="demo-area ux-demo">
+        <div class="demo-card">
+          <p class="label">Prenotazione corso</p>
+          <h3>Workshop introduttivo UX/UI</h3>
+          <p class="course-info">
+            Durata: 4 ore · Livello base · Esercitazione inclusa
+          </p>
+          <button class="action-button">Prenota il posto</button>
+          <a href="#" class="secondary-link">Leggi il programma</a>
+        </div>
+
+        <aside class="explanation-box">
+          <h3>Cosa osservare</h3>
+          <ul>
+            <li>Ordine delle informazioni</li>
+            <li>Chiarezza della call to action</li>
+            <li>Separazione tra azione primaria e secondaria</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="ui" class="lesson-section alternate">
+      <div class="section-heading">
+        <div>
+          <span class="section-number">02</span>
+          <h2>User Interface: colori, spazi e coerenza</h2>
+        </div>
+        <button class="toggle-button" data-toggle="ui-bad">
+          Disattiva buona UI
+        </button>
+      </div>
+
+      <p class="section-description">
+        Una buona UI usa colori coerenti, spaziature regolari, componenti
+        riconoscibili e uno stile visivo uniforme.
+      </p>
+
+      <div class="demo-area ui-demo">
+        <div class="profile-card">
+          <div class="avatar">MC</div>
+          <div>
+            <h3>Mario Conti</h3>
+            <p>UX Designer</p>
+          </div>
+          <button class="small-button">Segui</button>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <strong>24</strong>
+            <span>Progetti</span>
+          </div>
+          <div class="stat-card">
+            <strong>18</strong>
+            <span>Test utente</span>
+          </div>
+          <div class="stat-card">
+            <strong>92%</strong>
+            <span>Soddisfazione</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="accessibilita" class="lesson-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-number">03</span>
+          <h2>Accessibilità: contrasto e leggibilità</h2>
+        </div>
+        <button class="toggle-button" data-toggle="accessibility-bad">
+          Disattiva accessibilità
+        </button>
+      </div>
+
+      <p class="section-description">
+        Un'interfaccia accessibile usa contrasto sufficiente, testi leggibili,
+        pulsanti grandi e indicazioni comprensibili anche senza affidarsi solo al colore.
+      </p>
+
+      <div class="demo-area accessibility-demo">
+        <div class="form-card">
+          <label for="email">Indirizzo email</label>
+          <input id="email" type="email" placeholder="nome@esempio.it">
+
+          <label for="password">Password</label>
+          <input id="password" type="password" placeholder="Almeno 8 caratteri">
+
+          <p class="help-text">
+            La password deve contenere almeno una lettera maiuscola e un numero.
+          </p>
+
+          <button class="action-button">Crea account</button>
+        </div>
+
+        <aside class="explanation-box">
+          <h3>Cosa osservare</h3>
+          <ul>
+            <li>Contrasto tra testo e sfondo</li>
+            <li>Dimensione dei caratteri</li>
+            <li>Visibilità di bordi e campi</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="feedback" class="lesson-section alternate">
+      <div class="section-heading">
+        <div>
+          <span class="section-number">04</span>
+          <h2>Feedback: far capire cosa è successo</h2>
+        </div>
+        <button class="toggle-button" data-toggle="feedback-off">
+          Disattiva feedback
+        </button>
+      </div>
+
+      <p class="section-description">
+        Il feedback informa l'utente che un'azione è stata ricevuta,
+        elaborata o completata.
+      </p>
+
+      <div class="demo-area feedback-demo">
+        <div class="feedback-card">
+          <h3>Invia una richiesta</h3>
+          <p>Premi il pulsante e osserva la risposta dell'interfaccia.</p>
+          <button id="sendRequest" class="action-button">Invia richiesta</button>
+          <div id="message" class="success-message" aria-live="polite">
+            Richiesta inviata correttamente.
+          </div>
+        </div>
+
+        <aside class="explanation-box">
+          <h3>Cosa osservare</h3>
+          <ul>
+            <li>Conferma dell'azione</li>
+            <li>Stato visibile del sistema</li>
+            <li>Riduzione dell'incertezza</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="summary-section">
+      <h2>UX e UI lavorano insieme</h2>
+      <div class="comparison-grid">
+        <article>
+          <h3>UX</h3>
+          <p>
+            Riguarda il percorso, la comprensione, l'efficienza
+            e la facilità con cui l'utente raggiunge un obiettivo.
+          </p>
+        </article>
+        <article>
+          <h3>UI</h3>
+          <p>
+            Riguarda l'aspetto visivo, i componenti, i colori,
+            la tipografia e la coerenza grafica.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Demo didattica UX/UI realizzata in HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
