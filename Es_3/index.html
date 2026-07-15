@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX/UI Lab 3 - Principi di interazione</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">UX/UI Lab 3</div>
+      <div class="nav-links">
+        <a href="#consistenza">Consistenza</a>
+        <a href="#affordance">Affordance</a>
+        <a href="#prossimita">Prossimità</a>
+        <a href="#fitts">Legge di Fitts</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Laboratorio pratico di progettazione</p>
+      <h1>Principi di interazione da osservare direttamente</h1>
+      <p>Attiva e disattiva ogni principio per mostrare agli studenti come piccoli cambiamenti possano modificare comprensione, velocità e precisione d'uso.</p>
+      <a href="#consistenza" class="main-button">Apri il laboratorio</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="consistenza" class="lesson">
+      <div class="section-header">
+        <div><span>01</span><h2>Consistenza e standard</h2></div>
+        <button class="toggle-button" data-target="consistency-demo" data-class="consistency-bad">Rompi la consistenza</button>
+      </div>
+      <p class="intro">Elementi simili dovrebbero avere lo stesso aspetto e comportamento, così l'utente può riutilizzare ciò che ha già imparato.</p>
+      <div id="consistency-demo" class="demo consistency-demo">
+        <div class="content-card">
+          <h3>Pannello attività</h3>
+          <div class="toolbar">
+            <button class="tool-button">Nuovo</button><button class="tool-button">Modifica</button><button class="tool-button">Salva</button><button class="tool-button">Esporta</button>
+          </div>
+          <div class="task-list">
+            <div class="task-row"><span>Analisi utenti</span><button class="row-action">Apri</button></div>
+            <div class="task-row"><span>Wireframe iniziale</span><button class="row-action">Apri</button></div>
+            <div class="task-row"><span>Test del prototipo</span><button class="row-action">Apri</button></div>
+          </div>
+        </div>
+        <aside><h3>Cosa osservare</h3><p>Quando pulsanti con la stessa funzione cambiano stile e posizione, l'utente deve reinterpretarli ogni volta.</p></aside>
+      </div>
+    </section>
+
+    <section id="affordance" class="lesson alternate">
+      <div class="section-header">
+        <div><span>02</span><h2>Affordance e signifier</h2></div>
+        <button class="toggle-button" data-target="affordance-demo" data-class="affordance-bad">Nascondi gli indizi visivi</button>
+      </div>
+      <p class="intro">L'aspetto di un elemento dovrebbe suggerire chiaramente se può essere premuto, trascinato, selezionato o modificato.</p>
+      <div id="affordance-demo" class="demo affordance-demo">
+        <div class="content-card">
+          <h3>Azioni disponibili</h3>
+          <div class="action-grid">
+            <button class="visual-action"><strong>Scarica report</strong><span>Documento PDF</span></button>
+            <button class="visual-action"><strong>Condividi progetto</strong><span>Invia un collegamento</span></button>
+            <button class="visual-action"><strong>Duplica attività</strong><span>Crea una copia</span></button>
+          </div>
+          <label class="edit-label" for="projectName">Nome progetto modificabile</label>
+          <input id="projectName" class="editable-field" type="text" value="Nuovo sito aziendale">
+        </div>
+        <aside><h3>Cosa osservare</h3><p>Bordi, ombre, forma e cursore comunicano l'interattività prima ancora che l'utente faccia clic.</p></aside>
+      </div>
+    </section>
+
+    <section id="prossimita" class="lesson">
+      <div class="section-header">
+        <div><span>03</span><h2>Principio di prossimità</h2></div>
+        <button class="toggle-button" data-target="proximity-demo" data-class="proximity-bad">Disordina i gruppi</button>
+      </div>
+      <p class="intro">Gli elementi vicini vengono percepiti come collegati. Una buona distanza aiuta a capire quali informazioni appartengono allo stesso gruppo.</p>
+      <div id="proximity-demo" class="demo proximity-demo">
+        <div class="content-card">
+          <h3>Modulo di iscrizione</h3>
+          <div class="form-group personal-group"><h4>Dati personali</h4><label>Nome</label><input type="text" placeholder="Mario"><label>Cognome</label><input type="text" placeholder="Rossi"></div>
+          <div class="form-group contact-group"><h4>Contatti</h4><label>Email</label><input type="email" placeholder="mario@email.it"><label>Telefono</label><input type="tel" placeholder="+39 000 0000000"></div>
+          <div class="form-group preferences-group"><h4>Preferenze</h4><label>Modalità</label><select><option>In presenza</option><option>Online</option></select></div>
+        </div>
+        <aside><h3>Cosa osservare</h3><p>La distanza crea relazioni visive. Se tutti gli elementi hanno la stessa distanza, i gruppi diventano difficili da riconoscere.</p></aside>
+      </div>
+    </section>
+
+    <section id="fitts" class="lesson alternate">
+      <div class="section-header">
+        <div><span>04</span><h2>Legge di Fitts</h2></div>
+        <button class="toggle-button" data-target="fitts-demo" data-class="fitts-bad">Rendi difficile il bersaglio</button>
+      </div>
+      <p class="intro">Un elemento grande e vicino è più facile e veloce da raggiungere rispetto a un elemento piccolo e distante.</p>
+      <div id="fitts-demo" class="demo fitts-demo">
+        <div class="content-card experiment-card">
+          <h3>Esperimento di selezione</h3><p>Clicca il pulsante principale il più rapidamente possibile.</p>
+          <div class="target-zone"><button id="targetButton" class="target-button">Completa attività</button></div>
+          <p id="targetResult" class="result-text">Tentativi completati: <strong>0</strong></p>
+        </div>
+        <aside><h3>Cosa osservare</h3><p>Riducendo il pulsante e spostandolo lontano, aumenta il tempo necessario per raggiungerlo e cresce il rischio di errore.</p></aside>
+      </div>
+    </section>
+
+    <section class="summary">
+      <h2>Principi trattati</h2>
+      <div class="summary-grid">
+        <article><h3>Consistenza</h3><p>Comportamenti e componenti prevedibili.</p></article>
+        <article><h3>Affordance</h3><p>Indizi che comunicano come usare un elemento.</p></article>
+        <article><h3>Prossimità</h3><p>Distanze che definiscono gruppi e relazioni.</p></article>
+        <article><h3>Legge di Fitts</h3><p>Dimensione e distanza influenzano la facilità di selezione.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>UX/UI Lab 3 - Principi di interazione</footer>
+  <script src="script.js"></script>
+</body>
+</html>

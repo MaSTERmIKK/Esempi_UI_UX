@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX/UI Lab 5 - Principi finali</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <div class="logo">UX/UI Lab 5</div>
+    <div class="nav-links">
+      <a href="#recognition">Riconoscimento</a>
+      <a href="#mapping">Mapping</a>
+      <a href="#constraints">Vincoli</a>
+      <a href="#aesthetic">Estetica-usabilità</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <p class="eyebrow">Ultimo laboratorio interattivo</p>
+    <h1>Quattro principi per progettare interfacce più intuitive</h1>
+    <p>
+      Ogni demo permette di confrontare una soluzione efficace con una versione
+      meno intuitiva, così da rendere visibili le conseguenze progettuali.
+    </p>
+    <a href="#recognition" class="main-button">Inizia la demo</a>
+  </div>
+</header>
+
+<main>
+  <section id="recognition" class="lesson">
+    <div class="section-header">
+      <div>
+        <span>01</span>
+        <h2>Riconoscimento invece del ricordo</h2>
+      </div>
+      <button class="toggle-button" data-target="recognition-demo" data-class="recognition-bad">
+        Obbliga l'utente a ricordare
+      </button>
+    </div>
+
+    <p class="intro">
+      È più semplice riconoscere un'opzione visibile che ricordare informazioni
+      non presenti nella schermata.
+    </p>
+
+    <div id="recognition-demo" class="demo recognition-demo">
+      <div class="content-card">
+        <h3>Seleziona un comando rapido</h3>
+
+        <div class="shortcut-grid">
+          <button><span>📄</span><strong>Nuovo documento</strong></button>
+          <button><span>📁</span><strong>Apri progetto</strong></button>
+          <button><span>💾</span><strong>Salva file</strong></button>
+          <button><span>🔍</span><strong>Cerca</strong></button>
+        </div>
+
+        <div class="memory-mode">
+          <label for="commandCode">Inserisci il codice del comando</label>
+          <input id="commandCode" type="text" placeholder="Esempio: CMD-04">
+          <p>Usa il codice corretto senza consultare l'elenco.</p>
+        </div>
+      </div>
+
+      <aside>
+        <h3>Cosa osservare</h3>
+        <p>
+          Icone, nomi e azioni visibili riducono lo sforzo mentale rispetto
+          alla necessità di ricordare codici o sequenze.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="mapping" class="lesson alternate">
+    <div class="section-header">
+      <div>
+        <span>02</span>
+        <h2>Mapping naturale</h2>
+      </div>
+      <button class="toggle-button" data-target="mapping-demo" data-class="mapping-bad">
+        Inverti i controlli
+      </button>
+    </div>
+
+    <p class="intro">
+      La relazione tra un controllo e il suo effetto dovrebbe essere immediata
+      e coerente con la posizione o il movimento atteso.
+    </p>
+
+    <div id="mapping-demo" class="demo mapping-demo">
+      <div class="content-card">
+        <h3>Controllo illuminazione</h3>
+
+        <div class="room">
+          <div class="lamp left-lamp">Lampada sinistra</div>
+          <div class="lamp right-lamp">Lampada destra</div>
+        </div>
+
+        <div class="switch-panel">
+          <button class="left-switch">Interruttore sinistro</button>
+          <button class="right-switch">Interruttore destro</button>
+        </div>
+      </div>
+
+      <aside>
+        <h3>Cosa osservare</h3>
+        <p>
+          Il controllo posto a sinistra dovrebbe agire sull'elemento a sinistra.
+          Quando la relazione è invertita, aumenta la probabilità di errore.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="constraints" class="lesson">
+    <div class="section-header">
+      <div>
+        <span>03</span>
+        <h2>Vincoli progettuali</h2>
+      </div>
+      <button class="toggle-button" data-target="constraints-demo" data-class="constraints-bad">
+        Rimuovi i vincoli
+      </button>
+    </div>
+
+    <p class="intro">
+      I vincoli limitano le azioni non valide e aiutano l'utente a capire
+      cosa può essere fatto in un determinato momento.
+    </p>
+
+    <div id="constraints-demo" class="demo constraints-demo">
+      <div class="content-card">
+        <h3>Configurazione ordine</h3>
+
+        <label for="quantity">Quantità disponibile</label>
+        <input id="quantity" type="number" min="1" max="5" value="1">
+
+        <label for="delivery">Metodo di consegna</label>
+        <select id="delivery">
+          <option>Consegna standard</option>
+          <option>Consegna rapida</option>
+        </select>
+
+        <button id="confirmOrder" class="confirm-button">Conferma ordine</button>
+        <p class="constraint-note">Puoi ordinare da 1 a 5 unità.</p>
+      </div>
+
+      <aside>
+        <h3>Cosa osservare</h3>
+        <p>
+          Minimi, massimi e opzioni limitate impediscono scelte impossibili
+          e riducono la necessità di correggere errori dopo l'invio.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="aesthetic" class="lesson alternate">
+    <div class="section-header">
+      <div>
+        <span>04</span>
+        <h2>Effetto estetica-usabilità</h2>
+      </div>
+      <button class="toggle-button" data-target="aesthetic-demo" data-class="aesthetic-bad">
+        Disattiva la cura estetica
+      </button>
+    </div>
+
+    <p class="intro">
+      Le interfacce curate vengono spesso percepite come più semplici,
+      affidabili e piacevoli da utilizzare.
+    </p>
+
+    <div id="aesthetic-demo" class="demo aesthetic-demo">
+      <div class="content-card dashboard-card">
+        <div class="dashboard-header">
+          <div>
+            <p class="small-label">Riepilogo settimanale</p>
+            <h3>Prestazioni del progetto</h3>
+          </div>
+          <span class="status-badge">In linea</span>
+        </div>
+
+        <div class="metric-grid">
+          <article>
+            <strong>84%</strong>
+            <span>Attività completate</span>
+          </article>
+          <article>
+            <strong>12</strong>
+            <span>Task aperti</span>
+          </article>
+          <article>
+            <strong>4,7</strong>
+            <span>Valutazione media</span>
+          </article>
+        </div>
+
+        <div class="progress-row">
+          <span>Avanzamento generale</span>
+          <div class="progress-bar"><div></div></div>
+        </div>
+      </div>
+
+      <aside>
+        <h3>Cosa osservare</h3>
+        <p>
+          L'estetica non sostituisce la funzionalità, ma può aumentare
+          fiducia, tolleranza e percezione di qualità.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="summary">
+    <h2>Principi conclusivi</h2>
+    <div class="summary-grid">
+      <article><h3>Riconoscimento</h3><p>Mostrare opzioni invece di richiederne il ricordo.</p></article>
+      <article><h3>Mapping</h3><p>Collegare controlli ed effetti in modo intuitivo.</p></article>
+      <article><h3>Vincoli</h3><p>Impedire azioni non valide prima che accadano.</p></article>
+      <article><h3>Estetica-usabilità</h3><p>Migliorare fiducia e percezione attraverso la cura visiva.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer>UX/UI Lab 5 - Principi finali</footer>
+<script src="script.js"></script>
+</body>
+</html>

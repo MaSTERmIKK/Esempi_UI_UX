@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX/UI Lab 4 - Principi comportamentali</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <div class="logo">UX/UI Lab 4</div>
+    <div class="nav-links">
+      <a href="#jakob">Legge di Jakob</a>
+      <a href="#restorff">Von Restorff</a>
+      <a href="#seriale">Posizione seriale</a>
+      <a href="#tesler">Legge di Tesler</a>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <p class="eyebrow">Psicologia applicata all'interfaccia</p>
+    <h1>Principi comportamentali da sperimentare</h1>
+    <p>Ogni sezione mostra come aspettative, memoria e attenzione influenzano l'esperienza dell'utente.</p>
+    <a href="#jakob" class="main-button">Avvia la demo</a>
+  </div>
+</header>
+
+<main>
+<section id="jakob" class="lesson">
+  <div class="section-header">
+    <div><span>01</span><h2>Legge di Jakob</h2></div>
+    <button class="toggle-button" data-target="jakob-demo" data-class="jakob-bad">Rompi le convenzioni</button>
+  </div>
+  <p class="intro">Gli utenti si aspettano che un'interfaccia funzioni in modo simile ai prodotti che già conoscono.</p>
+  <div id="jakob-demo" class="demo jakob-demo">
+    <div class="content-card">
+      <div class="fake-browser">
+        <div class="topbar">
+          <div class="brand">ShopNow</div>
+          <input type="search" placeholder="Cerca prodotti">
+          <button class="cart-button">Carrello</button>
+        </div>
+        <div class="product-card">
+          <div class="product-image">IMG</div>
+          <div>
+            <h3>Cuffie wireless</h3>
+            <p>Audio immersivo e autonomia prolungata.</p>
+            <strong>79,90 €</strong>
+            <button class="buy-button">Aggiungi al carrello</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside><h3>Cosa osservare</h3><p>Ricerca in alto, carrello visibile e azione vicino al prodotto rispettano aspettative consolidate.</p></aside>
+  </div>
+</section>
+
+<section id="restorff" class="lesson alternate">
+  <div class="section-header">
+    <div><span>02</span><h2>Effetto Von Restorff</h2></div>
+    <button class="toggle-button" data-target="restorff-demo" data-class="restorff-bad">Elimina l'elemento distintivo</button>
+  </div>
+  <p class="intro">Un elemento diverso dagli altri tende a essere notato e ricordato più facilmente.</p>
+  <div id="restorff-demo" class="demo restorff-demo">
+    <div class="content-card">
+      <h3>Scegli il piano</h3>
+      <div class="pricing-grid">
+        <article class="price-card"><h4>Base</h4><p class="price">9 €</p><p>Funzioni essenziali</p><button>Scegli Base</button></article>
+        <article class="price-card featured"><span class="recommended">Più scelto</span><h4>Pro</h4><p class="price">19 €</p><p>Funzioni avanzate</p><button>Scegli Pro</button></article>
+        <article class="price-card"><h4>Team</h4><p class="price">39 €</p><p>Collaborazione completa</p><button>Scegli Team</button></article>
+      </div>
+    </div>
+    <aside><h3>Cosa osservare</h3><p>Una sola opzione evidenziata guida l'attenzione. Se tutte appaiono uguali, nessuna emerge.</p></aside>
+  </div>
+</section>
+
+<section id="seriale" class="lesson">
+  <div class="section-header">
+    <div><span>03</span><h2>Effetto posizione seriale</h2></div>
+    <button class="toggle-button" data-target="serial-demo" data-class="serial-bad">Nascondi le azioni importanti</button>
+  </div>
+  <p class="intro">Le persone ricordano meglio gli elementi collocati all'inizio e alla fine di una sequenza.</p>
+  <div id="serial-demo" class="demo serial-demo">
+    <div class="content-card">
+      <h3>Menu applicazione</h3>
+      <div class="menu-list">
+        <button class="important first">Dashboard</button>
+        <button>Progetti</button><button>Messaggi</button><button>Statistiche</button>
+        <button>Documenti</button><button>Integrazioni</button><button>Preferenze</button>
+        <button class="important last">Assistenza</button>
+      </div>
+    </div>
+    <aside><h3>Cosa osservare</h3><p>Le funzioni principali sono più facili da trovare quando occupano l'inizio o la fine della sequenza.</p></aside>
+  </div>
+</section>
+
+<section id="tesler" class="lesson alternate">
+  <div class="section-header">
+    <div><span>04</span><h2>Legge di Tesler</h2></div>
+    <button class="toggle-button" data-target="tesler-demo" data-class="tesler-bad">Sposta la complessità sull'utente</button>
+  </div>
+  <p class="intro">Ogni processo contiene una complessità inevitabile: un buon sistema ne assorbe una parte.</p>
+  <div id="tesler-demo" class="demo tesler-demo">
+    <div class="content-card">
+      <h3>Prenota un incontro</h3>
+      <div class="simple-booking">
+        <label>Giorno</label>
+        <select><option>Lunedì 20 luglio</option><option>Martedì 21 luglio</option><option>Mercoledì 22 luglio</option></select>
+        <label>Orario disponibile</label>
+        <select><option>10:00</option><option>11:30</option><option>15:00</option></select>
+        <button class="confirm-button">Conferma prenotazione</button>
+      </div>
+      <div class="complex-booking">
+        <label>Data completa</label><input type="text" placeholder="GG/MM/AAAA">
+        <label>Ora iniziale</label><input type="text" placeholder="HH:MM">
+        <label>Durata in minuti</label><input type="number" placeholder="60">
+        <label>Fuso orario</label><input type="text" placeholder="UTC+2">
+        <label>Codice sala</label><input type="text" placeholder="Inserisci codice">
+        <button class="confirm-button">Conferma prenotazione</button>
+      </div>
+    </div>
+    <aside><h3>Cosa osservare</h3><p>Il sistema può filtrare date, orari e disponibilità, evitando calcoli e compilazioni inutili.</p></aside>
+  </div>
+</section>
+
+<section class="summary">
+  <h2>Principi trattati</h2>
+  <div class="summary-grid">
+    <article><h3>Legge di Jakob</h3><p>Rispettare modelli già familiari.</p></article>
+    <article><h3>Von Restorff</h3><p>Far emergere ciò che deve attirare attenzione.</p></article>
+    <article><h3>Posizione seriale</h3><p>Collocare bene gli elementi prioritari.</p></article>
+    <article><h3>Legge di Tesler</h3><p>Gestire la complessità nel sistema.</p></article>
+  </div>
+</section>
+</main>
+
+<footer>UX/UI Lab 4 - Principi comportamentali</footer>
+<script src="script.js"></script>
+</body>
+</html>
